@@ -1,0 +1,101 @@
+0 verbose cli /data/data/com.termux/files/usr/bin/node /data/data/com.termux/files/usr/bin/npm
+1 info using npm@11.6.2
+2 info using node@v24.11.1
+3 silly config load:file:/data/data/com.termux/files/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/data/data/com.termux/files/home/manga-web/.npmrc
+5 silly config load:file:/data/data/com.termux/files/home/.npmrc
+6 silly config load:file:/data/data/com.termux/files/usr/etc/npmrc
+7 verbose title npm install express body-parser
+8 verbose argv "install" "express" "body-parser"
+9 verbose logfile logs-max:10 dir:/data/data/com.termux/files/home/.npm/_logs/2025-12-23T09_13_48_113Z-
+10 verbose logfile /data/data/com.termux/files/home/.npm/_logs/2025-12-23T09_13_48_113Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly packumentCache heap:1174405120 maxSize:293601280 maxEntrySize:146800640
+13 silly logfile done cleaning log files
+14 silly idealTree buildDeps
+15 silly fetch manifest body-parser@^2.2.1
+16 silly packumentCache full:https://registry.npmjs.org/body-parser cache-miss
+17 http fetch GET 200 https://registry.npmjs.org/body-parser 1239ms (cache revalidated)
+18 silly packumentCache full:https://registry.npmjs.org/body-parser set size:194402 disposed:false
+19 silly fetch manifest express@^5.2.1
+20 silly packumentCache full:https://registry.npmjs.org/express cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/express 505ms (cache revalidated)
+22 silly packumentCache full:https://registry.npmjs.org/express set size:801189 disposed:false
+23 silly placeDep ROOT body-parser@2.2.1 REPLACE for: manga-web@1.0.0 want: ^2.2.1
+24 silly placeDep ROOT express@5.2.1 REPLACE for: manga-web@1.0.0 want: ^5.2.1
+25 silly reify moves {}
+26 silly audit bulk request {
+26 silly audit   accepts: [ '2.0.0' ],
+26 silly audit   bytes: [ '3.1.2' ],
+26 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+26 silly audit   'call-bound': [ '1.0.4' ],
+26 silly audit   'content-disposition': [ '1.0.1' ],
+26 silly audit   'content-type': [ '1.0.5' ],
+26 silly audit   cookie: [ '0.7.2' ],
+26 silly audit   'cookie-signature': [ '1.2.2' ],
+26 silly audit   debug: [ '4.4.3' ],
+26 silly audit   depd: [ '2.0.0' ],
+26 silly audit   'dunder-proto': [ '1.0.1' ],
+26 silly audit   'ee-first': [ '1.1.1' ],
+26 silly audit   encodeurl: [ '2.0.0' ],
+26 silly audit   'es-define-property': [ '1.0.1' ],
+26 silly audit   'es-errors': [ '1.3.0' ],
+26 silly audit   'es-object-atoms': [ '1.1.1' ],
+26 silly audit   'escape-html': [ '1.0.3' ],
+26 silly audit   etag: [ '1.8.1' ],
+26 silly audit   finalhandler: [ '2.1.1' ],
+26 silly audit   forwarded: [ '0.2.0' ],
+26 silly audit   fresh: [ '2.0.0' ],
+26 silly audit   'function-bind': [ '1.1.2' ],
+26 silly audit   'get-intrinsic': [ '1.3.0' ],
+26 silly audit   'get-proto': [ '1.0.1' ],
+26 silly audit   gopd: [ '1.2.0' ],
+26 silly audit   'has-symbols': [ '1.1.0' ],
+26 silly audit   hasown: [ '2.0.2' ],
+26 silly audit   'http-errors': [ '2.0.1' ],
+26 silly audit   'iconv-lite': [ '0.7.1' ],
+26 silly audit   inherits: [ '2.0.4' ],
+26 silly audit   'ipaddr.js': [ '1.9.1' ],
+26 silly audit   'is-promise': [ '4.0.0' ],
+26 silly audit   'math-intrinsics': [ '1.1.0' ],
+26 silly audit   'media-typer': [ '1.1.0' ],
+26 silly audit   'merge-descriptors': [ '2.0.0' ],
+26 silly audit   'mime-db': [ '1.54.0' ],
+26 silly audit   'mime-types': [ '3.0.2' ],
+26 silly audit   ms: [ '2.1.3' ],
+26 silly audit   negotiator: [ '1.0.0' ],
+26 silly audit   'object-inspect': [ '1.13.4' ],
+26 silly audit   'on-finished': [ '2.4.1' ],
+26 silly audit   once: [ '1.4.0' ],
+26 silly audit   parseurl: [ '1.3.3' ],
+26 silly audit   'path-to-regexp': [ '8.3.0' ],
+26 silly audit   'proxy-addr': [ '2.0.7' ],
+26 silly audit   qs: [ '6.14.0' ],
+26 silly audit   'range-parser': [ '1.2.1' ],
+26 silly audit   'raw-body': [ '3.0.2' ],
+26 silly audit   router: [ '2.2.0' ],
+26 silly audit   'safer-buffer': [ '2.1.2' ],
+26 silly audit   send: [ '1.2.1' ],
+26 silly audit   'serve-static': [ '2.2.1' ],
+26 silly audit   setprototypeof: [ '1.2.0' ],
+26 silly audit   'side-channel': [ '1.1.0' ],
+26 silly audit   'side-channel-list': [ '1.0.0' ],
+26 silly audit   'side-channel-map': [ '1.0.1' ],
+26 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+26 silly audit   statuses: [ '2.0.2' ],
+26 silly audit   toidentifier: [ '1.0.1' ],
+26 silly audit   'type-is': [ '2.0.1' ],
+26 silly audit   unpipe: [ '1.0.0' ],
+26 silly audit   vary: [ '1.1.2' ],
+26 silly audit   wrappy: [ '1.0.2' ],
+26 silly audit   'body-parser': [ '2.2.1' ],
+26 silly audit   express: [ '5.2.1' ]
+26 silly audit }
+27 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 764ms
+28 silly audit report {}
+29 verbose cwd /data/data/com.termux/files/home/manga-web
+30 verbose os Linux 5.15.167-android13-8-31192385-abA057FXXSADYH1
+31 verbose node v24.11.1
+32 verbose npm  v11.6.2
+33 verbose exit 0
+34 info ok

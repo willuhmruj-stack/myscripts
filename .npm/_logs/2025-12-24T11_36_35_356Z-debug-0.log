@@ -1,0 +1,137 @@
+0 verbose cli /data/data/com.termux/files/usr/bin/node /data/data/com.termux/files/usr/bin/npm
+1 info using npm@11.6.2
+2 info using node@v24.11.1
+3 silly config load:file:/data/data/com.termux/files/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/data/data/com.termux/files/home/manga-web/.npmrc
+5 silly config load:file:/data/data/com.termux/files/home/.npmrc
+6 silly config load:file:/data/data/com.termux/files/usr/etc/npmrc
+7 verbose title npm install compression
+8 verbose argv "install" "compression"
+9 verbose logfile logs-max:10 dir:/data/data/com.termux/files/home/.npm/_logs/2025-12-24T11_36_35_356Z-
+10 verbose logfile /data/data/com.termux/files/home/.npm/_logs/2025-12-24T11_36_35_356Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly packumentCache heap:1174405120 maxSize:293601280 maxEntrySize:146800640
+13 silly logfile done cleaning log files
+14 silly idealTree buildDeps
+15 silly fetch manifest compression@*
+16 silly packumentCache full:https://registry.npmjs.org/compression cache-miss
+17 http fetch GET 200 https://registry.npmjs.org/compression 950ms (cache miss)
+18 silly packumentCache full:https://registry.npmjs.org/compression set size:undefined disposed:false
+19 silly placeDep ROOT compression@1.8.1 OK for: manga-web@1.0.0 want: *
+20 silly fetch manifest compressible@~2.0.18
+21 silly packumentCache full:https://registry.npmjs.org/compressible cache-miss
+22 silly fetch manifest debug@2.6.9
+23 silly packumentCache full:https://registry.npmjs.org/debug cache-miss
+24 silly fetch manifest negotiator@~0.6.4
+25 silly packumentCache full:https://registry.npmjs.org/negotiator cache-miss
+26 http fetch GET 200 https://registry.npmjs.org/debug 621ms (cache revalidated)
+27 silly packumentCache full:https://registry.npmjs.org/debug set size:195840 disposed:false
+28 http fetch GET 200 https://registry.npmjs.org/negotiator 956ms (cache revalidated)
+29 silly packumentCache full:https://registry.npmjs.org/negotiator set size:48046 disposed:false
+30 http fetch GET 200 https://registry.npmjs.org/compressible 1276ms (cache miss)
+31 silly packumentCache full:https://registry.npmjs.org/compressible set size:undefined disposed:false
+32 silly placeDep ROOT compressible@2.0.18 OK for: compression@1.8.1 want: ~2.0.18
+33 silly placeDep node_modules/compression debug@2.6.9 OK for: compression@1.8.1 want: 2.6.9
+34 silly placeDep node_modules/compression negotiator@0.6.4 OK for: compression@1.8.1 want: ~0.6.4
+35 silly fetch manifest ms@2.0.0
+36 silly packumentCache full:https://registry.npmjs.org/ms cache-miss
+37 http fetch GET 200 https://registry.npmjs.org/ms 364ms (cache revalidated)
+38 silly packumentCache full:https://registry.npmjs.org/ms set size:92208 disposed:false
+39 silly placeDep node_modules/compression ms@2.0.0 OK for: debug@2.6.9 want: 2.0.0
+40 silly reify moves {}
+41 silly audit bulk request {
+41 silly audit   accepts: [ '2.0.0' ],
+41 silly audit   'body-parser': [ '2.2.1' ],
+41 silly audit   bytes: [ '3.1.2' ],
+41 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+41 silly audit   'call-bound': [ '1.0.4' ],
+41 silly audit   'content-disposition': [ '1.0.1' ],
+41 silly audit   'content-type': [ '1.0.5' ],
+41 silly audit   cookie: [ '0.7.2' ],
+41 silly audit   'cookie-signature': [ '1.2.2', '1.0.7' ],
+41 silly audit   debug: [ '4.4.3', '2.6.9' ],
+41 silly audit   depd: [ '2.0.0' ],
+41 silly audit   'dunder-proto': [ '1.0.1' ],
+41 silly audit   'ee-first': [ '1.1.1' ],
+41 silly audit   encodeurl: [ '2.0.0' ],
+41 silly audit   'es-define-property': [ '1.0.1' ],
+41 silly audit   'es-errors': [ '1.3.0' ],
+41 silly audit   'es-object-atoms': [ '1.1.1' ],
+41 silly audit   'escape-html': [ '1.0.3' ],
+41 silly audit   etag: [ '1.8.1' ],
+41 silly audit   express: [ '5.2.1' ],
+41 silly audit   'express-session': [ '1.18.2' ],
+41 silly audit   ms: [ '2.0.0', '2.1.3' ],
+41 silly audit   finalhandler: [ '2.1.1' ],
+41 silly audit   forwarded: [ '0.2.0' ],
+41 silly audit   fresh: [ '2.0.0' ],
+41 silly audit   'function-bind': [ '1.1.2' ],
+41 silly audit   'get-intrinsic': [ '1.3.0' ],
+41 silly audit   'get-proto': [ '1.0.1' ],
+41 silly audit   gopd: [ '1.2.0' ],
+41 silly audit   'has-symbols': [ '1.1.0' ],
+41 silly audit   hasown: [ '2.0.2' ],
+41 silly audit   'http-errors': [ '2.0.1' ],
+41 silly audit   'iconv-lite': [ '0.7.1' ],
+41 silly audit   inherits: [ '2.0.4' ],
+41 silly audit   'ipaddr.js': [ '1.9.1' ],
+41 silly audit   'is-promise': [ '4.0.0' ],
+41 silly audit   'math-intrinsics': [ '1.1.0' ],
+41 silly audit   'media-typer': [ '1.1.0' ],
+41 silly audit   'merge-descriptors': [ '2.0.0' ],
+41 silly audit   'mime-db': [ '1.54.0' ],
+41 silly audit   'mime-types': [ '3.0.2' ],
+41 silly audit   negotiator: [ '1.0.0', '0.6.4' ],
+41 silly audit   'object-inspect': [ '1.13.4' ],
+41 silly audit   'on-finished': [ '2.4.1' ],
+41 silly audit   'on-headers': [ '1.1.0' ],
+41 silly audit   once: [ '1.4.0' ],
+41 silly audit   parseurl: [ '1.3.3' ],
+41 silly audit   'path-to-regexp': [ '8.3.0' ],
+41 silly audit   'proxy-addr': [ '2.0.7' ],
+41 silly audit   qs: [ '6.14.0' ],
+41 silly audit   'random-bytes': [ '1.0.0' ],
+41 silly audit   'range-parser': [ '1.2.1' ],
+41 silly audit   'raw-body': [ '3.0.2' ],
+41 silly audit   router: [ '2.2.0' ],
+41 silly audit   'safe-buffer': [ '5.2.1' ],
+41 silly audit   'safer-buffer': [ '2.1.2' ],
+41 silly audit   send: [ '1.2.1' ],
+41 silly audit   'serve-static': [ '2.2.1' ],
+41 silly audit   setprototypeof: [ '1.2.0' ],
+41 silly audit   'side-channel': [ '1.1.0' ],
+41 silly audit   'side-channel-list': [ '1.0.0' ],
+41 silly audit   'side-channel-map': [ '1.0.1' ],
+41 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+41 silly audit   statuses: [ '2.0.2' ],
+41 silly audit   toidentifier: [ '1.0.1' ],
+41 silly audit   'type-is': [ '2.0.1' ],
+41 silly audit   'uid-safe': [ '2.1.5' ],
+41 silly audit   unpipe: [ '1.0.0' ],
+41 silly audit   vary: [ '1.1.2' ],
+41 silly audit   wrappy: [ '1.0.2' ],
+41 silly audit   compression: [ '1.8.1' ],
+41 silly audit   compressible: [ '2.0.18' ]
+41 silly audit }
+42 http cache compressible@https://registry.npmjs.org/compressible/-/compressible-2.0.18.tgz 0ms (cache hit)
+43 http cache ms@https://registry.npmjs.org/ms/-/ms-2.0.0.tgz 0ms (cache hit)
+44 http cache compression@https://registry.npmjs.org/compression/-/compression-1.8.1.tgz 0ms (cache hit)
+45 http cache negotiator@https://registry.npmjs.org/negotiator/-/negotiator-0.6.4.tgz 0ms (cache hit)
+46 http cache debug@https://registry.npmjs.org/debug/-/debug-2.6.9.tgz 0ms (cache hit)
+47 silly tarball no local data for compressible@https://registry.npmjs.org/compressible/-/compressible-2.0.18.tgz. Extracting by manifest.
+48 silly tarball no local data for compression@https://registry.npmjs.org/compression/-/compression-1.8.1.tgz. Extracting by manifest.
+49 http fetch GET 200 https://registry.npmjs.org/compressible/-/compressible-2.0.18.tgz 365ms (cache miss)
+50 http fetch GET 200 https://registry.npmjs.org/compression/-/compression-1.8.1.tgz 386ms (cache miss)
+51 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 1017ms
+52 silly audit report {}
+53 silly ADD node_modules/compressible
+54 silly ADD node_modules/compression
+55 silly ADD node_modules/compression/node_modules/ms
+56 silly ADD node_modules/compression/node_modules/negotiator
+57 silly ADD node_modules/compression/node_modules/debug
+58 verbose cwd /data/data/com.termux/files/home/manga-web
+59 verbose os Linux 5.15.167-android13-8-31192385-abA057FXXSADYH1
+60 verbose node v24.11.1
+61 verbose npm  v11.6.2
+62 verbose exit 0
+63 info ok
